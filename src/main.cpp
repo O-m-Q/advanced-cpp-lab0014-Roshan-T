@@ -1,7 +1,7 @@
 #include <iostream>
 #include <vector>
 
-#include "project/set.h"
+#include "../include/project/set.h"
 
 int main() {
     Set a;

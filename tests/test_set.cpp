@@ -1,7 +1,7 @@
 #define CATCH_CONFIG_MAIN
 #include "catch.hpp"
 
-#include "project/set.h"
+#include "../include/project/set.h"
 
 #include <algorithm>
 #include <stdexcept>
